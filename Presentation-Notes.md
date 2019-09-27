@@ -3,7 +3,7 @@
 	* < 6 mins
 	* minimal slides
 	* split even ~ 1 min each
-## talking points
+## Elliot's talking points
 - Present question/problem
 - Propose solution
 - How what you built will solve this question
